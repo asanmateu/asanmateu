@@ -1,6 +1,6 @@
 ## Hi, I'm Toni <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-I solve problems, generate ideas, and design strategies.
+I like to solve problems, spark ideas, and strategize creatively.
 
 ```javascript
 const current = {
