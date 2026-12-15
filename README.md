@@ -4,7 +4,7 @@ I like to solve problems, spark ideas, and strategize creatively.
 
 ```javascript
 const current = {
-  role: 'Intelligent grid platform development @ Envelio',
+  role: 'Intelligent Grid Platform's core @ Envelio',
   prev: 'LLMs and security telemetry systems @ Kertos',
   stack: ['native Python', 'Claude Code']
 }
